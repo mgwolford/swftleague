@@ -11,9 +11,6 @@ import {
 import { divisions, awardCategories } from "../data/predictionOptions";
 
 function Predictions() {
-  const lockDate = new Date("2026-09-09T17:00:00-04:00");
-  const isLocked = new Date() > lockDate;
-
   const activeManagers = managers.filter((manager) => manager.active !== false);
   const submissionEndpoint = import.meta.env.VITE_PREDICTIONS_ENDPOINT;
   const afcTeams = nflTeams.filter((team) => team.division.startsWith("AFC"));
@@ -192,26 +189,11 @@ function Predictions() {
     }
   }
 
-  if (isLocked) {
-    return (
-      <main className="predictions-page">
-        <section className="predictions-hero">
-          <h1>Season Predictions</h1>
-          <p>Predictions are locked for the season.</p>
-          <p className="lock-note">Locked on September 9 at 5:00 PM ET.</p>
-        </section>
-      </main>
-    );
-  }
-
   return (
     <main className="predictions-page">
       <section className="predictions-hero">
         <h1>Season Predictions</h1>
-        <p>
-          Pick your NFL season predictions before the deadline. Predictions lock
-          on September 9 at 5:00 PM ET.
-        </p>
+        <p>Make your NFL season predictions.</p>
         {submissionStatus === "success" && (
           <p className="submission-message success" role="status">{submissionMessage}</p>
         )}
