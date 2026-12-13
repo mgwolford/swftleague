@@ -1,0 +1,152 @@
+.playoffs-page {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem) 0;
+  color: #f5f5f5;
+}
+
+.playoffs-header {
+  margin-bottom: 1.75rem;
+  text-align: center;
+}
+
+.playoffs-eyebrow {
+  margin: 0 0 0.45rem;
+  color: #f5a623;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.playoffs-header h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 6vw, 3.8rem);
+  line-height: 1.05;
+}
+
+.playoffs-intro {
+  max-width: 620px;
+  margin: 0.9rem auto 0;
+  color: #d3d7dc;
+  line-height: 1.6;
+}
+
+.playoffs-seasons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+  margin: 1.5rem 0 1.25rem;
+}
+
+.playoffs-season {
+  min-width: 4.25rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid #65707a;
+  border-radius: 999px;
+  background: rgba(10, 19, 27, 0.88);
+  color: #f5f5f5;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease,
+    transform 150ms ease;
+}
+
+.playoffs-season:hover {
+  border-color: #f5a623;
+  transform: translateY(-1px);
+}
+
+.playoffs-season.is-selected {
+  border-color: #f5a623;
+  background: #f5a623;
+  color: #15191d;
+}
+
+.playoffs-season:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.playoffs-season-content,
+.playoffs-records-note {
+  margin-top: 1rem;
+  padding: clamp(1.1rem, 3vw, 1.8rem);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  background: rgba(7, 17, 25, 0.9);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+.playoffs-season-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.playoffs-season-heading .playoffs-eyebrow {
+  margin-bottom: 0.3rem;
+}
+
+.playoffs-season-heading h2,
+.playoffs-records-note h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+}
+
+.playoffs-status {
+  padding: 0.4rem 0.7rem;
+  border: 1px solid rgba(245, 166, 35, 0.55);
+  border-radius: 999px;
+  color: #ffd27d;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.playoffs-empty-state {
+  min-height: 230px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.playoffs-trophy {
+  margin-bottom: 0.6rem;
+  font-size: 2.25rem;
+}
+
+.playoffs-empty-state h3 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.playoffs-empty-state p,
+.playoffs-records-note p {
+  max-width: 620px;
+  margin: 0.65rem 0 0;
+  color: #c5cbd1;
+  line-height: 1.6;
+}
+
+.playoffs-records-note {
+  margin-top: 1rem;
+}
+
+@media (max-width: 540px) {
+  .playoffs-page {
+    width: min(100% - 1rem, 1100px);
+  }
+
+  .playoffs-season-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
