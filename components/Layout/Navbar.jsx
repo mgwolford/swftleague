@@ -11,6 +11,7 @@ function Navbar() {
           <Link to="/manager-history">Manager History</Link>
           <Link to="/records">Records</Link>
           <Link to="/headtohead">Head-to-Head</Link>
+          <Link to="/Playoffs">Playoffs</Link>
           <Link to="/predictions">Predictions</Link>
         </div>
       </div>
