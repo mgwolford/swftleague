@@ -4,6 +4,14 @@ import BackToTop from "../components/Layout/BackToTop";
 import trophyImg from "../assets/trophy.png";
 import "../styles/global.css";
 
+function jumpToSection(event, sectionId) {
+  event.preventDefault();
+  document.getElementById(sectionId)?.scrollIntoView({
+    behavior: "smooth",
+    block: "start",
+  });
+}
+
 const recordSections = [
   { id: "best-regular-season-records", title: "Best Regular Season Records" },
   { id: "highest-score-in-a-game", title: "Highest Score In A Game" },
@@ -90,7 +98,11 @@ function Records() {
       </section>
       <nav className="records-nav" aria-label="Jump to record section">
         {recordSections.map((section) => (
-          <a key={section.id} href={`#${section.id}`}>
+          <a
+            key={section.id}
+            href={`#${section.id}`}
+            onClick={(event) => jumpToSection(event, section.id)}
+          >
             {section.title}
           </a>
         ))}

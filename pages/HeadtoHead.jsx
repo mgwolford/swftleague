@@ -5,6 +5,14 @@ import BackToTop from "../components/Layout/BackToTop";
 import faceoffImg from "../assets/faceoff.png";
 import "../styles/global.css";
 
+function jumpToSection(event, sectionId) {
+  event.preventDefault();
+  document.getElementById(sectionId)?.scrollIntoView({
+    behavior: "smooth",
+    block: "start",
+  });
+}
+
 function HeadtoHead() {
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -29,7 +37,11 @@ function HeadtoHead() {
 
       <nav className="head-to-head-nav" aria-label="Jump to owner section">
         {ownerSections.map((section) => (
-          <a key={section.id} href={`#${section.id}`}>
+          <a
+            key={section.id}
+            href={`#${section.id}`}
+            onClick={(event) => jumpToSection(event, section.id)}
+          >
             {section.owner}
           </a>
         ))}

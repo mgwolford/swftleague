@@ -8,6 +8,14 @@ function createManagerAnchorId(name) {
   return `manager-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}`;
 }
 
+function jumpToSection(event, sectionId) {
+  event.preventDefault();
+  document.getElementById(sectionId)?.scrollIntoView({
+    behavior: "smooth",
+    block: "start",
+  });
+}
+
 function ManagerHistory() {
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -22,7 +30,13 @@ function ManagerHistory() {
       <p>A season-by-season breakdown of each manager's performance.</p>
       <nav className="manager-history-nav" aria-label="Jump to manager">
         {managerHistory.map((manager) => (
-          <a key={manager.id} href={`#${createManagerAnchorId(manager.manager)}`}>
+          <a
+            key={manager.id}
+            href={`#${createManagerAnchorId(manager.manager)}`}
+            onClick={(event) =>
+              jumpToSection(event, createManagerAnchorId(manager.manager))
+            }
+          >
             {manager.manager}
           </a>
         ))}
