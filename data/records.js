@@ -2,9 +2,9 @@ const records = [
   {
     id: 1,
     title: "Highest Score",
-    value: "272.22",
-    holder: "Matt",
-    year: 2024,
+    value: "290.58",
+    holder: "Erich",
+    year: 2026,
   },
   {
     id: 2,

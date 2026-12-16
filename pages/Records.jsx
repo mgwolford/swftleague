@@ -24,34 +24,34 @@ const recordSections = [
 
 const regularSeasonRecords = [
   { name: "Alex", record: "11-2", year: 2021 },
+  { name: "Alex", record: "11-2", year: 2026 },
   { name: "Alex", record: "10-3", year: 2020 },
   { name: "Daniel", record: "10-3", year: 2023 },
   { name: "Jesse", record: "10-3", year: 2024 },
-  { name: "6 tied", record: "9-4", year: "2020-current" },
 ];
 
 const highestScoreInAGame = [
+  { name: "Erich", points: 290.58, year: 2026 },
+  { name: "Sejla", points: 274.25, year: 2026},
   { name: "Matt", points: 272.22, year: 2024 },
   { name: "Daniel", points: 264.29, year: 2025 },
   { name: "Jesse", points: 257.61, year: 2025},
-  { name: "Matt", points: 255.74, year: 2024},
-  { name: "Daniel", points: 254.16, year: 2024}
 ];
 
 const lowestScoreInAGame = [
   { name: "Greg", points: 73.24, year: 2020 },
+  { name: "Sejla", points: 83.56, year: 2026 },
   { name: "Daniel", points: 89.64, year: 2021 },
   { name: "Mike", points: 98.54, year: 2023 },
   { name: "Mike", points: 98.82, year: 2022 },
-  { name: "Jesse", points: 101.74, year: 2020 },
 ];
 
 const closestGame = [
   { name: "Matt over Greg", points: 0.15, year: 2023 },
   { name: "Matt over Daniel", points: 0.21, year: 2025 },
+  { name: "Alex over Greg", points: 0.51, year: 2026 },
   { name: "Erich over Matt", points: 1.37, year: 2023 },
   { name: "Greg over Daniel", points: 1.50, year: 2020 },
-  { name: "Greg over Daniel", points: 1.66, year: 2021 },
 ];
 
 const biggestBlowout = [
@@ -59,15 +59,16 @@ const biggestBlowout = [
   { name: "Jesse over Alex", points: 119.62, year: 2025 },
   { name: "Erich over Mike", points: 114.04, year: 2022 },
   { name: "Josh over Daniel", points: 113.15, year: 2021 },
-  { name: "Matt over Alex", points: 111.40, year: 2024 },
+  { name: "Jesse over Mike", points: 112.13, year: 2026 },
 ];
 
 const mostPointsInASeason = [
     { name: "Daniel", points: 2573.87, year: 2025 },
     { name: "Daniel", points: 2484.25, year: 2023 },
+    { name: "Alex", points: 2453.59, year: 2026 },
     { name: "Mike", points: 2426.32, year: 2023 },
     { name: "Matt", points: 2371.20, year: 2024},
-    { name: "Daniel", points: 2364.95, year: 2024 },
+
 ]
 
 const leastPointsScoredAgainstInASeason = [
