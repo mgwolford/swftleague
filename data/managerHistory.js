@@ -48,6 +48,13 @@ const managerHistory = [
         lowestScore: 126.66,
         playoffs: true,
       },
+      {
+        year: 2026,
+        record: "11-2",
+        highestScore: 257.04,
+        lowestScore: 149.68,
+        playoffs: true,
+      }
     ],
   },
   {
@@ -98,6 +105,13 @@ const managerHistory = [
         playoffs: true,
         leagueWinner: true,
       },
+      {
+        year: 2026,
+        record: "6-7",
+        highestScore: 197.82,
+        lowestScore: 99.01,
+        playoffs: false,
+      },
     ],
   },
   {
@@ -144,6 +158,13 @@ const managerHistory = [
         record: "6-7",
         highestScore: 202.2,
         lowestScore: 104.85,
+        playoffs: false,
+      },
+      {
+        year: 2026,
+        record: "5-8",
+        highestScore: 240.35,
+        lowestScore: 102.31,
         playoffs: false,
       },
     ],
@@ -194,6 +215,13 @@ const managerHistory = [
         lowestScore: 104.49,
         playoffs: true,
       },
+       {
+        year: 2026,
+        record: "7-6",
+        highestScore: 250.60,
+        lowestScore: 123.21,
+        playoffs: true,
+      },
     ],
   },
   {
@@ -240,6 +268,13 @@ const managerHistory = [
         record: "7-6",
         highestScore: 213.46,
         lowestScore: 116.88,
+        playoffs: true,
+      },
+      {
+        year: 2026,
+        record: "6-7",
+        highestScore: 218.75,
+        lowestScore: 146.86,
         playoffs: true,
       },
     ],
@@ -290,9 +325,16 @@ const managerHistory = [
         lowestScore: 119.39,
         playoffs: false,
       },
+      {
+        year: 2026,
+        record: "7-6",
+        highestScore: 243.41,
+        lowestScore: 127.66,
+        playoffs: true,
+      },
     ],
   },
-  {
+    {
     id: 7,
     manager: "Erich",
     seasons: [
@@ -339,10 +381,30 @@ const managerHistory = [
         lowestScore: 121.56,
         playoffs: false,
       },
+      {
+        year: 2026,
+        record: "5-8",
+        highestScore: 290.58,
+        lowestScore: 135.52,
+        playoffs: false,
+      },
+    ],
+  },
+      {
+    id: 8,
+    manager: "Sejla",
+    seasons: [
+      {
+        year: 2026,
+        record: "5-8",
+        highestScore: 274.25,
+        lowestScore: 83.56,
+        playoffs: false,
+      },
     ],
   },
   {
-    id: 8,
+    id: 9,
     manager: "Josh",
     seasons: [
       {

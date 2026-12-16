@@ -57,20 +57,21 @@ const managers = [
   },
   {
     id: 8,
+    manager: "Sejla",
+    championships: 0,
+    playoffAppearances: 0,
+    overallRecord: "0-0",
+    active: true,
+  },
+    {
+    id: 9,
     manager: "Josh",
     championships: 0,
     playoffAppearances: 2,
     overallRecord: "32-46",
     active: false,
   },
-  {
-    id: 9,
-    manager: "Sejla",
-    championships: 0,
-    playoffAppearances: 0,
-    overallRecord: "0-0",
-    active: true,
-  }
+  
 ];
 
 export default managers;

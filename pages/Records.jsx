@@ -20,6 +20,7 @@ const recordSections = [
   { id: "biggest-blowout", title: "Biggest Blowout" },
   { id: "most-points-in-a-season", title: "Most Points Scored In A Season" },
   { id: "least-points-against-in-a-season", title: "Least Points Scored Against In A Season" },
+  { id: "most-points-against-in-a-season", title: "Most Points Scored Against In A Season" },
 ];
 
 const regularSeasonRecords = [
@@ -77,6 +78,14 @@ const leastPointsScoredAgainstInASeason = [
     { name: "Daniel", points: 2017.31, year: 2024 },
     { name: "Jesse", points: 2054.57, year: 2025 },
     { name: "Daniel", points: 2087.72, year: 2023 },
+]
+
+const mostPointsScoredAgainstInASeason = [
+    { name: "Mike", points: 2449.62, year: 2026 },
+    { name: "Erich", points: 2430.74, year: 2026 },
+    { name: "Matt", points: 2406.02, year: 2023 },
+    { name: "Mike", points: 2389.40, year: 2024 },
+    { name: "Matt", points: 2363.58, year: 2024},
 ]
 
 
@@ -138,6 +147,11 @@ function Records() {
           title="Least Points Scored Against In A Season"
           records={leastPointsScoredAgainstInASeason}
           sectionId="least-points-against-in-a-season"
+        />
+        <RecordsPage
+          title="Most Points Scored Against In A Season"
+          records={mostPointsScoredAgainstInASeason}
+          sectionId="most-points-against-in-a-season"
         />
       </section>
       <BackToTop />

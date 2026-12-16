@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./Playoffs.css";
+import "../styles/Playoffs.css";
 
 const playoffSeasons = [2020, 2021, 2022, 2023, 2024, 2025];
 
@@ -16,6 +16,14 @@ export default function Playoffs() {
           champion.
         </p>
       </header>
+
+      <section className="playoffs-records-note">
+        <h2>All-Time Playoff Records</h2>
+        <p>
+          Manager playoff records, appearances, and championships will be
+          summarized here once the season results are added.
+        </p>
+      </section>
 
       <nav className="playoffs-seasons" aria-label="Choose a playoff season">
         {playoffSeasons.map((season) => (
@@ -52,13 +60,7 @@ export default function Playoffs() {
         </div>
       </section>
 
-      <section className="playoffs-records-note">
-        <h2>All-Time Playoff Records</h2>
-        <p>
-          Manager playoff records, appearances, and championships will be
-          summarized here once the season results are added.
-        </p>
-      </section>
+      
     </main>
   );
 }
